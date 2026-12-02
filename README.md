@@ -38,7 +38,7 @@ npm run build
 | `src/` | The React page |
 | `shared/` | Types both sides use |
 | `test/` | Occupancy tests, run inside the Workers runtime |
-| `docs/` | [Brief](docs/brief.md), [decisions](docs/decisions.md), [architecture](docs/architecture.md), [roadmap](docs/roadmap.md) |
+| `docs/` | [Brief](docs/brief.md), [decisions](docs/decisions.md), [architecture](docs/architecture.md), [code tour](docs/code-tour.md), [roadmap](docs/roadmap.md) |
 
 ## Deploy
 
