@@ -8,6 +8,11 @@ Agreed on 2 December 2026, after reviewing the [brief](brief.md).
 - Free tiers only. Nothing paid without discussing it first.
 - Non-commercial. If it is ever monetised, it would be through adverts.
 
+## Priorities
+
+- Performance.
+- Accessibility.
+
 ## Stack (replaces the brief's Supabase and Vercel)
 
 - React, TypeScript, Vite.
