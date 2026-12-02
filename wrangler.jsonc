@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "knock",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "send_metrics": false,
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "ROOM", "class_name": "Room" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }],
+  "vars": {
+    "MAX_VISIT_SECONDS": 300,
+    "HEARTBEAT_SECONDS": 15,
+    "TIMEOUT_SECONDS": 45,
+    "AWAY_GRACE_SECONDS": 15
+  },
+  "observability": { "enabled": false }
+}

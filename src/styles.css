@@ -1,0 +1,74 @@
+:root {
+  color-scheme: dark;
+  --night: #0b0a09;
+  --wall: #26221d;
+  --wood: #1b1611;
+  --light: #d9cfc0;
+  --dim: #8f8579;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--night);
+  color: var(--light);
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.room {
+  background: var(--wall);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: wait;
+}
+
+button:focus-visible {
+  outline: 1px solid var(--light);
+  outline-offset: 4px;
+}
+
+.door {
+  width: min(14rem, 60vw);
+  aspect-ratio: 1 / 2;
+  background: var(--wood);
+  border: 1px solid #3a3027;
+  border-bottom: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.door:hover:not(:disabled) {
+  border-color: var(--dim);
+}
+
+.leave {
+  background: none;
+  border: 1px solid var(--dim);
+  padding: 0.6rem 1.6rem;
+}
+
+.quiet {
+  min-height: 1.5em;
+  margin: 0;
+  color: var(--dim);
+}
